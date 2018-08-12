@@ -1,0 +1,1 @@
+Footer for the DGG GitHub website wiki footer
